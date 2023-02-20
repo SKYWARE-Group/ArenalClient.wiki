@@ -4,7 +4,7 @@
 
 The laboratory or medical center makes an order to a central laboratory. In this case, the samples are collected in the medical center or smaller lab and are sent to central laboratory for testing.
 
-In the example below, the order consists of a two tests (Glucose and Albumin, LOINC coded) and one sample (Serum, LOINC coded).
+In the example below, the order consists of a two tests (Glucose and Albumin) and one sample (Serum). Both parties agrees that tests and sample types are coded with LOINC codes. Тhe patient is identified with Bulgarian EGN (ЕГН).
 
 ```json
 {
