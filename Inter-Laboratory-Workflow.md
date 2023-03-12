@@ -1,8 +1,8 @@
 # Inter-Laboratory Workflow
 
-The laboratory or medical center makes an order to a central laboratory. In this case, the samples are collected in the medical center or smaller lab and are sent to central laboratory for testing.
+The laboratory or medical center makes an order to a central laboratory. In this case, the samples are collected in the medical center or smaller lab and are sent to central laboratory for testing. The central laboratory provide endpoints for result retreival.
 
-In the example below, the order consists of a two tests (Glucose and Albumin) and one sample (Serum). Both parties agrees that tests and sample types are coded with LOINC codes. Тhe patient is identified with Bulgarian EGN (ЕГН).
+This use case is a kind of implementation of [IHE Inter Laboratory Workflow - ILW](https://wiki.ihe.net/index.php/Inter_Laboratory_Workflow). Currently only Web API is implemented. Further versions will have [HL7](https://www.hl7.org/) bindings and will strictly comply wit ILW.
 
 ```mermaid
 sequenceDiagram
