@@ -6,7 +6,9 @@ The laboratory or medical center makes an order to a central laboratory. In this
 
 This use case is a kind of implementation of [IHE Inter Laboratory Workflow - ILW](https://wiki.ihe.net/index.php/Inter_Laboratory_Workflow). Currently only Web API is implemented. Further versions will have [HL7](https://www.hl7.org/) bindings and will strictly comply wit ILW.
 
-<img src="https://user-images.githubusercontent.com/10154711/224568430-6064676a-12dc-4554-aaaa-5cc0e5f1fc15.png" width="70%"/>
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/10154711/224568430-6064676a-12dc-4554-aaaa-5cc0e5f1fc15.png" width="70%"/>
+</p>
 
 ## Arenal process
 
