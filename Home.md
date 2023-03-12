@@ -1,1 +1,5 @@
-Welcome to the ArenalClient wiki!
+# Welcome to the Arenal Client documentation!
+
+## Contents:
+* [[Authentication and Authorization|Authentication]]
+
