@@ -1,4 +1,4 @@
-# Welcome to the Arenal Client documentation!
+# Preface
 
 ## Contents:
 * [[Authentication and Authorization|Authentication]]
