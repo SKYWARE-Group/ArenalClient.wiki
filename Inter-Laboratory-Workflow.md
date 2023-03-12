@@ -1,6 +1,4 @@
-# Use cases
-
-## Laboratory order
+# Inter-Laboratory Workflow
 
 The laboratory or medical center makes an order to a central laboratory. In this case, the samples are collected in the medical center or smaller lab and are sent to central laboratory for testing.
 
