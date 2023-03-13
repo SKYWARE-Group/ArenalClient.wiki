@@ -8,7 +8,7 @@
 | `bg.brra` | ЕИК | Bulgaria | None | |
 | `bg.grao` | ЕГН | Bulgaria | None | |
 | `bg.his` | Разни | Bulgaria | Номенклатури:<br>`null`<br>`CL022`<br>`CL024` | Usage:<br>НРН<br>Ordering service/examination<br>Test identification |
-| `org.hl7` | HL7 code | All | HL7 tables:<br>`0487`<br>`0371` | Usage:<br> Sample type<br> Sample additive |
+| `org.hl7` | HL7 code | Any | HL7 tables:<br>`0487`<br>`0371` | Usage:<br> Sample type<br> Sample additive |
 | `bg.mi` | ЛНЧ | Bulgaria | None |  |
 | `bg.mh` | РЦЗ/РЗИ код | Bulgaria | None | |
 | `bg.nhif` | Продукт/ЛЗ | Bulgaria | Номенклатури:<br>`prod`<br>`org` | Usage:<br>изследване/кл. пътека/др.<br>НЗОК номер на ЛЗ |
