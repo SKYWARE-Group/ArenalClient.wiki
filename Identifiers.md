@@ -3,6 +3,7 @@
 | Authority | Identifier type | Applicable country | Dictionaries | Notes |
 | :---  | :---  | :---  | :---  | :---  |
 | `local` | Any | Any | Any | Upon agreement between corresponding parties |
+| `int.who` | Any | Any | Standards<br>`icd-9`<br>`icd-10`<br>`icd-11`| Coding of diagnoses<br>ICD-9<br>ICD-10<br>ICD-11 |
 | `bg.bma` | УИН | Bulgaria | None | |
 | `bg.brra` | ЕИК | Bulgaria | None | |
 | `bg.grao` | ЕГН | Bulgaria | None | |
