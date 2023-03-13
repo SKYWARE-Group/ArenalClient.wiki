@@ -15,5 +15,5 @@ Currently supported identifier types (alphabetically sorted)
 | `bg.nhif` | Продукт/ЛЗ | Bulgaria | Номенклатури:<br>`prod`<br>`org` | Usage:<br>изследване/кл. пътека/др.<br>НЗОК номер на ЛЗ |
 | `eu.vies` | EU VAT number | EU countries | None | |
 | `int.who` | Diagnosis| Any | Standards<br>`icd-9`<br>`icd-10`<br>`icd-11`| Coding of diagnoses<br>ICD-9<br>ICD-10<br>ICD-11 |
-| `org.loinc` | Loinc code | All | None | Use for test identification, see [Loinc](https://loinc.org/) |
+| `org.loinc` | Test code | Any | None | Use for test identification, see [Loinc](https://loinc.org/) |
 
