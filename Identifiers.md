@@ -4,7 +4,7 @@ Currently supported identifier types (alphabetically sorted)
 
 | Authority | Identifier type | Applicable country | Dictionaries | Notes |
 | :---  | :---  | :---  | :---  | :---  |
-| `local` | Any | Any | Any | Upon agreement between corresponding parties |
+| `arenal` | Any | Any | Any | Arenal issued codes |
 | `bg.bma` | УИН | Bulgaria | None | |
 | `bg.brra` | ЕИК | Bulgaria | None | |
 | `bg.grao` | ЕГН | Bulgaria | None | |
@@ -15,5 +15,7 @@ Currently supported identifier types (alphabetically sorted)
 | `bg.nhif` | Продукт/ЛЗ | Bulgaria | Номенклатури:<br>`prod`<br>`org` | Usage:<br>изследване/кл. пътека/др.<br>НЗОК номер на ЛЗ |
 | `eu.vies` | EU VAT number | EU countries | None | |
 | `int.who` | Diagnosis| Any | Standards<br>`icd-9`<br>`icd-10`<br>`icd-11`| Coding of diagnoses<br>ICD-9 (obsolete)<br>ICD-10<br>ICD-11 |
+| `local` | Any | Any | Any | Upon agreement between corresponding parties |
+| `net.ihe` | Process| Any | None| Coding of processes/workflows |
 | `org.loinc` | Test code | Any | None | Use for test identification, see [Loinc](https://loinc.org/) |
 
