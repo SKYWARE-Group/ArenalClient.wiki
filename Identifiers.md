@@ -8,7 +8,7 @@ Currently supported identifier types (alphabetically sorted)
 | `bg.bma` | УИН | Bulgaria | None | |
 | `bg.brra` | ЕИК | Bulgaria | None | |
 | `bg.grao` | ЕГН | Bulgaria | None | |
-| `bg.his` | Разни | Bulgaria | Номенклатури:<br>`null`<br>`CL022`<br>`CL024` | Номенклатури:<br>НРН<br>Изследване<br>Тест |
+| `bg.his` | Разни | Bulgaria | Номенклатури:<br>`null`<br>`nborn`<br>`cl022`<br>`cl024` | Номенклатури:<br>НРН<br>Новородени<br>Изследване<br>Тест |
 | `org.hl7` | Many | Any | HL7 tables:<br>`0487`<br>`0371` | Usage:<br> Sample type<br> Sample additive |
 | `bg.mi` | ЛНЧ | Bulgaria | None |  |
 | `bg.mh` | РЦЗ/РЗИ код | Bulgaria | None | |
