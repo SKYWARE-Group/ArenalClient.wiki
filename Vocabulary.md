@@ -8,4 +8,7 @@
   <dt>Provider</dt>
   <dd>A party which performs orders</dd>
 
+  <dt>Compendium</dt>
+  <dd>A list of services (examinations, products, etc.) which Provider offers to the other parties. Pricelist, catalogue.</dd>
+
 </dl>
