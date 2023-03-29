@@ -11,7 +11,7 @@ GET https://base-arenal-url.com/api/orders?where=(providerId,eq,'G-123456')
 
 ### Predicate
 
-<img src="https://user-images.githubusercontent.com/10154711/228406969-9c60d2ea-cef7-43f9-a0e2-2c3ee0e193a3.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/10154711/228409155-a3c12c76-c869-4dc4-a892-e434629277f7.png" width="70%"/>
 
 Examples
 ```
