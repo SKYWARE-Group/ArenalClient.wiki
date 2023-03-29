@@ -1,5 +1,10 @@
 ## Preface
 
+In endpoints which return list of objects, there is a filtering expression, represented as query string. Here is the example:
+```
+GET https://base-arenal-url.com/api/orders?where=(providerId,eq,'G-123456')
+```
+
 ## Implementation
 
 ### Where expression
