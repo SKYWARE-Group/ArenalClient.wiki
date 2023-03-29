@@ -13,7 +13,7 @@ GET https://base-arenal-url.com/api/orders?where=(providerId,eq,'G-123456')
 
 <img src="https://user-images.githubusercontent.com/10154711/228428609-0774b2d4-9ab9-42d0-b30a-5a402f76efb8.png" width="60%"/>
 
-<img src="https://user-images.githubusercontent.com/10154711/228429013-12fc20ae-185e-496f-9c95-5b26abeabfeb.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/10154711/228595633-f27f2cea-8b7a-48ff-8717-3e9e3cad4287.png" width="70%"/>
 
 
 Examples
