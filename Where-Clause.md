@@ -20,4 +20,5 @@ Examples
 ```
 (providerId,eq,'G-123456')
 (created,gt,2023-03-01)
+(created,bw,2023-03-01,2023-03-34)
 ```
